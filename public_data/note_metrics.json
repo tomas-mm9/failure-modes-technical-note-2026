@@ -1,0 +1,978 @@
+{
+ "campaign_cap_ccu": 18.0,
+ "cost_summary": {
+  "cap": 18.0,
+  "fabry": 1.91,
+  "mash": 2.0,
+  "pct_of_cap": {
+   "fabry": 10.61111111111111,
+   "mash": 11.11111111111111
+  }
+ },
+ "fabry": {
+  "boltz": {
+   "acid": {
+    "combined": {
+     "auc": 0.275,
+     "ci95": [
+      0.0667,
+      0.5419
+     ],
+     "n_neg": 5,
+     "n_pos": 12,
+     "p_exact_one_sided": 0.924855
+    },
+    "ecfp4": {
+     "auc": 0.7667,
+     "ci95": [
+      0.4333,
+      1.0
+     ],
+     "n_neg": 5,
+     "n_pos": 12,
+     "p_exact_one_sided": 0.047835
+    },
+    "iptm": {
+     "auc": 0.1333,
+     "ci95": [
+      0.0,
+      0.3333
+     ],
+     "n_neg": 5,
+     "n_pos": 12,
+     "p_exact_one_sided": 0.993213
+    }
+   },
+   "full": {
+    "combined": {
+     "auc": 0.6979,
+     "ci95": [
+      0.4549,
+      0.9097
+     ],
+     "n_neg": 12,
+     "n_pos": 12,
+     "p_exact_one_sided": 0.051718
+    },
+    "ecfp4": {
+     "auc": 0.8611,
+     "ci95": [
+      0.6804,
+      1.0
+     ],
+     "n_neg": 12,
+     "n_pos": 12,
+     "p_exact_one_sided": 0.000893
+    },
+    "iptm": {
+     "auc": 0.6319,
+     "ci95": [
+      0.3681,
+      0.8681
+     ],
+     "n_neg": 12,
+     "n_pos": 12,
+     "p_exact_one_sided": 0.145671
+    }
+   },
+   "stage1": {
+    "combined": {
+     "auc": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n_neg": 7,
+     "n_pos": 12,
+     "p_exact_one_sided": 2e-05
+    },
+    "ecfp4": {
+     "auc": 0.9286,
+     "ci95": [
+      0.7738,
+      1.0
+     ],
+     "n_neg": 7,
+     "n_pos": 12,
+     "p_exact_one_sided": 0.000595
+    },
+    "iptm": {
+     "auc": 0.9881,
+     "ci95": [
+      0.9286,
+      1.0
+     ],
+     "n_neg": 7,
+     "n_pos": 12,
+     "p_exact_one_sided": 4e-05
+    }
+   }
+  },
+  "ccu": {
+   "rescue": 0.0,
+   "s0": 0.8,
+   "s1": 1.11,
+   "total": 1.91
+  },
+  "compounds": [
+   {
+    "id": "FAB-POS-01",
+    "inverted": false,
+    "iptm": 0.9779098033905029,
+    "n_centres": 4,
+    "n_inverted_centres": 0,
+    "stratum": "positive_reference_chaperone",
+    "veto": null,
+    "y": 1
+   },
+   {
+    "id": "FAB-POS-02",
+    "inverted": true,
+    "iptm": 0.9600455164909363,
+    "n_centres": 4,
+    "n_inverted_centres": 3,
+    "stratum": "positive_published_binder",
+    "veto": "VETO_CHIRALITY_INVERSION",
+    "y": 1
+   },
+   {
+    "id": "FAB-POS-03",
+    "inverted": false,
+    "iptm": 0.963891327381134,
+    "n_centres": 4,
+    "n_inverted_centres": 0,
+    "stratum": "positive_published_binder",
+    "veto": null,
+    "y": 1
+   },
+   {
+    "id": "FAB-POS-04",
+    "inverted": false,
+    "iptm": 0.9509808421134949,
+    "n_centres": 4,
+    "n_inverted_centres": 0,
+    "stratum": "positive_published_binder",
+    "veto": null,
+    "y": 1
+   },
+   {
+    "id": "FAB-POS-05",
+    "inverted": false,
+    "iptm": 0.9469949007034302,
+    "n_centres": 4,
+    "n_inverted_centres": 0,
+    "stratum": "positive_published_binder",
+    "veto": null,
+    "y": 1
+   },
+   {
+    "id": "FAB-POS-06",
+    "inverted": false,
+    "iptm": 0.938574492931366,
+    "n_centres": 4,
+    "n_inverted_centres": 0,
+    "stratum": "positive_published_binder",
+    "veto": null,
+    "y": 1
+   },
+   {
+    "id": "FAB-POS-07",
+    "inverted": true,
+    "iptm": 0.9508908987045288,
+    "n_centres": 4,
+    "n_inverted_centres": 1,
+    "stratum": "positive_published_binder",
+    "veto": "VETO_CHIRALITY_INVERSION",
+    "y": 1
+   },
+   {
+    "id": "FAB-POS-08",
+    "inverted": true,
+    "iptm": 0.9555495381355286,
+    "n_centres": 4,
+    "n_inverted_centres": 1,
+    "stratum": "positive_published_binder",
+    "veto": "VETO_CHIRALITY_INVERSION",
+    "y": 1
+   },
+   {
+    "id": "FAB-POS-09",
+    "inverted": true,
+    "iptm": 0.9488677978515625,
+    "n_centres": 4,
+    "n_inverted_centres": 1,
+    "stratum": "positive_published_binder",
+    "veto": "VETO_CHIRALITY_INVERSION",
+    "y": 1
+   },
+   {
+    "id": "FAB-POS-10",
+    "inverted": false,
+    "iptm": 0.9708910584449768,
+    "n_centres": 3,
+    "n_inverted_centres": 0,
+    "stratum": "positive_published_binder",
+    "veto": null,
+    "y": 1
+   },
+   {
+    "id": "FAB-POS-11",
+    "inverted": true,
+    "iptm": 0.9693480730056763,
+    "n_centres": 4,
+    "n_inverted_centres": 2,
+    "stratum": "positive_published_binder",
+    "veto": "VETO_CHIRALITY_INVERSION",
+    "y": 1
+   },
+   {
+    "id": "FAB-POS-12",
+    "inverted": false,
+    "iptm": 0.951616108417511,
+    "n_centres": 5,
+    "n_inverted_centres": 0,
+    "stratum": "positive_published_binder",
+    "veto": null,
+    "y": 1
+   },
+   {
+    "id": "FAB-NEG-01",
+    "inverted": false,
+    "iptm": 0.9344633221626282,
+    "n_centres": 2,
+    "n_inverted_centres": 0,
+    "stratum": "negative_other_target_chaperone",
+    "veto": null,
+    "y": 0
+   },
+   {
+    "id": "FAB-NEG-02",
+    "inverted": false,
+    "iptm": 0.7907362580299377,
+    "n_centres": 0,
+    "n_inverted_centres": 0,
+    "stratum": "negative_other_target_chaperone",
+    "veto": null,
+    "y": 0
+   },
+   {
+    "id": "FAB-NEG-03",
+    "inverted": false,
+    "iptm": 0.8230907917022705,
+    "n_centres": 0,
+    "n_inverted_centres": 0,
+    "stratum": "negative_other_target_chaperone",
+    "veto": null,
+    "y": 0
+   },
+   {
+    "id": "FAB-NEG-04",
+    "inverted": false,
+    "iptm": 0.7514982223510742,
+    "n_centres": 1,
+    "n_inverted_centres": 0,
+    "stratum": "negative_other_target_chaperone",
+    "veto": null,
+    "y": 0
+   },
+   {
+    "id": "FAB-NEG-05",
+    "inverted": true,
+    "iptm": 0.9725337624549866,
+    "n_centres": 4,
+    "n_inverted_centres": 1,
+    "stratum": "negative_hard_polar_analogue",
+    "veto": "VETO_CHIRALITY_INVERSION",
+    "y": 0
+   },
+   {
+    "id": "FAB-NEG-06",
+    "inverted": true,
+    "iptm": 0.9678208231925964,
+    "n_centres": 4,
+    "n_inverted_centres": 1,
+    "stratum": "negative_hard_polar_analogue",
+    "veto": "VETO_CHIRALITY_INVERSION",
+    "y": 0
+   },
+   {
+    "id": "FAB-NEG-07",
+    "inverted": true,
+    "iptm": 0.9642394781112671,
+    "n_centres": 5,
+    "n_inverted_centres": 1,
+    "stratum": "negative_hard_polar_analogue",
+    "veto": "VETO_CHIRALITY_INVERSION",
+    "y": 0
+   },
+   {
+    "id": "FAB-NEG-08",
+    "inverted": true,
+    "iptm": 0.97833651304245,
+    "n_centres": 4,
+    "n_inverted_centres": 1,
+    "stratum": "negative_hard_polar_analogue",
+    "veto": "VETO_CHIRALITY_INVERSION",
+    "y": 0
+   },
+   {
+    "id": "FAB-NEG-09",
+    "inverted": false,
+    "iptm": 0.9758081436157227,
+    "n_centres": 3,
+    "n_inverted_centres": 0,
+    "stratum": "negative_hard_polar_analogue",
+    "veto": null,
+    "y": 0
+   },
+   {
+    "id": "FAB-NEG-10",
+    "inverted": true,
+    "iptm": 0.9314000606536865,
+    "n_centres": 5,
+    "n_inverted_centres": 2,
+    "stratum": "negative_property_matched_approved_drug",
+    "veto": "VETO_CHIRALITY_INVERSION",
+    "y": 0
+   },
+   {
+    "id": "FAB-NEG-11",
+    "inverted": true,
+    "iptm": 0.899526059627533,
+    "n_centres": 1,
+    "n_inverted_centres": 1,
+    "stratum": "negative_property_matched_approved_drug",
+    "veto": "VETO_CHIRALITY_INVERSION",
+    "y": 0
+   },
+   {
+    "id": "FAB-NEG-12",
+    "inverted": false,
+    "iptm": 0.9424077272415161,
+    "n_centres": 0,
+    "n_inverted_centres": 0,
+    "stratum": "negative_property_matched_approved_drug",
+    "veto": null,
+    "y": 0
+   }
+  ],
+  "decision_s1": {
+   "go_full_met": false,
+   "verdict": "GO_STAGE1_FILTER"
+  },
+  "dgj": {
+   "inverted_vs_input": 0,
+   "iptm": 0.9779098033905029
+  },
+  "dnj": {
+   "flipped_vs_crystal": 0,
+   "inverted_vs_input": 1,
+   "iptm": 0.97833651304245,
+   "mcs_rmsd_a": 0.53
+  },
+  "inversion": {
+   "fraction": 0.4583333333333333,
+   "gate_veto_code": "VETO_CHIRALITY_INVERSION",
+   "hard_polar_negatives": {
+    "inverted": 4,
+    "n": 5
+   },
+   "n": 11,
+   "of": 24,
+   "other_negatives": {
+    "inverted": 2,
+    "n": 7
+   },
+   "positives": {
+    "inverted": 5,
+    "n": 12
+   }
+  },
+  "panel": {
+   "n": 24,
+   "n_neg": 12,
+   "n_pos": 12,
+   "sha256": "28ba31aa3787d65643f5644be414148a2606356ef484e7bef1a50c2459d2795a",
+   "spec_sha256": "8a2f3fe9e1a22936e465d9cdb24c8ee43c4f3c49635135c3136651af3d5cec3a"
+  },
+  "pdb": {
+   "boltz_input": "3HG2",
+   "vina_receptor": "3S5Y"
+  },
+  "s0_smoke": {
+   "homodimer_centre_a": 2.487,
+   "monomer_centre_a": 2.539,
+   "monomer_rmsd_vs_crystal_a": 0.531
+  },
+  "stability": {
+   "by_class": {
+    "catalytic_site": {
+     "median": 0.408,
+     "n": 38,
+     "q1": -0.051,
+     "q3": 1.336,
+     "values": [
+      1.7162576913833618,
+      2.933828592300415,
+      2.158737897872925,
+      2.161691188812256,
+      -0.29962754249572754,
+      0.40766632556915283,
+      0.6432434320449829,
+      1.4184081554412842,
+      0.20552653074264526,
+      0.1084476113319397,
+      -0.1909419298171997,
+      0.037048935890197754,
+      0.1085163950920105,
+      -0.4265206456184387,
+      0.6625062227249146,
+      0.8011059761047363,
+      1.4823651313781738,
+      -0.0677499771118164,
+      0.8250353932380676,
+      -0.036102890968322754,
+      -0.15185678005218506,
+      1.2060842514038086,
+      0.7253945469856262,
+      -0.08273708820343018,
+      -0.53123939037323,
+      0.265506386756897,
+      0.2819424271583557,
+      0.8724926114082336,
+      0.40891873836517334,
+      1.1021921634674072,
+      1.9486777782440186,
+      1.4364569187164307,
+      3.0876405239105225,
+      1.3799023628234863,
+      -0.056468039751052856,
+      -0.3386542797088623,
+      -0.02951827645301819,
+      -1.1571533679962158
+     ]
+    },
+    "pathogenic_not_on_label": {
+     "median": 1.184,
+     "n": 27,
+     "q1": 0.753,
+     "q3": 2.074,
+     "values": [
+      1.3576542139053345,
+      2.7353098392486572,
+      1.5576149225234985,
+      2.191528797149658,
+      0.10372352600097656,
+      2.36875057220459,
+      0.6850875616073608,
+      1.730609655380249,
+      0.9451358318328857,
+      0.35028067231178284,
+      2.7184324264526367,
+      0.8092603087425232,
+      2.0216429233551025,
+      0.8988093733787537,
+      2.125840425491333,
+      3.6471192836761475,
+      -0.27852368354797363,
+      0.9474868774414062,
+      1.0562628507614136,
+      0.6310832500457764,
+      1.1837575435638428,
+      0.3527742028236389,
+      1.0276269912719727,
+      0.6963474750518799,
+      2.3956360816955566,
+      1.4003710746765137,
+      1.9662867784500122
+     ]
+    },
+    "strict_core": {
+     "median": 0.822,
+     "n": 23,
+     "q1": 0.624,
+     "q3": 1.363,
+     "values": [
+      1.626892328262329,
+      0.8216659426689148,
+      1.9545133113861084,
+      -0.001412510871887207,
+      0.6379081606864929,
+      1.5413715839385986,
+      0.816032350063324,
+      1.2625634670257568,
+      0.5923236012458801,
+      0.6469870805740356,
+      0.6087139248847961,
+      0.5783623456954956,
+      0.6102017164230347,
+      1.4063293933868408,
+      0.8177894353866577,
+      1.4119887351989746,
+      0.19020476937294006,
+      0.884347677230835,
+      2.4218461513519287,
+      0.852995753288269,
+      0.7301583290100098,
+      1.3202216625213623,
+      1.2693400382995605
+     ]
+    }
+   },
+   "convention": "ThermoMPNN ddG kcal/mol; positive = destabilising",
+   "n_scored": 89,
+   "n_v1_positive": 8,
+   "n_v2_positive": 12,
+   "v1_contrast": {
+    "auc": 0.348,
+    "ci95": [
+     0.216,
+     0.486
+    ],
+    "p_one_sided": 0.9765
+   },
+   "v1_predictions_sha256": "07dc4f8222ba7b96b80b897c155e5905c6c64360ae10cd15d60420c8d8fbd7c3",
+   "v1_threshold": 0.822,
+   "v2_status": "EXPLORATORY_POST_S0",
+   "v2_window": [
+    0.5,
+    2.0
+   ]
+  },
+  "uniprot": "P06280",
+  "vina": {
+   "acid_threshold": 0.8,
+   "conformer_counts": {
+    "1": 16,
+    "2": 4,
+    "3": 4
+   },
+   "conformer_rule": {
+    "energy_window_kcal": 8.0,
+    "exhaustiveness": 8,
+    "n_embedded": 30,
+    "rmsd_min_a": 0.75
+   },
+   "hard_polar_far": [
+    "FAB-NEG-05"
+   ],
+   "hard_polar_near_site": {
+    "d_max": 3.117,
+    "d_min": 2.8,
+    "n": 4,
+    "of": 5
+   },
+   "ligands_all_conformers_pass": 24,
+   "n_conformers_docked": 36,
+   "n_dockings": 36,
+   "poses_pass": 358,
+   "poses_total": 358,
+   "positives_near_site": {
+    "n": 10,
+    "of": 12
+   },
+   "redock_criterion_a": 2.0,
+   "redock_rmsd_a": 0.754,
+   "roc": {
+    "acid": {
+     "combined": {
+      "auc": 0.6333,
+      "ci95": [
+       0.3333,
+       0.8833
+      ],
+      "n_neg": 5,
+      "n_pos": 12,
+      "p_exact_one_sided": 0.212831
+     },
+     "ecfp4": {
+      "auc": 0.7667,
+      "ci95": [
+       0.4333,
+       1.0
+      ],
+      "n_neg": 5,
+      "n_pos": 12,
+      "p_exact_one_sided": 0.047835
+     },
+     "vina_raw": {
+      "auc": 0.8,
+      "ci95": [
+       0.5667,
+       0.9833
+      ],
+      "n_neg": 5,
+      "n_pos": 12,
+      "p_exact_one_sided": 0.031836
+     }
+    },
+    "full": {
+     "combined": {
+      "auc": 0.7153,
+      "ci95": [
+       0.4861,
+       0.8958
+      ],
+      "n_neg": 12,
+      "n_pos": 12,
+      "p_exact_one_sided": 0.037201
+     },
+     "ecfp4": {
+      "auc": 0.8611,
+      "ci95": [
+       0.6736,
+       1.0
+      ],
+      "n_neg": 12,
+      "n_pos": 12,
+      "p_exact_one_sided": 0.000893
+     },
+     "vina_raw": {
+      "auc": 0.6528,
+      "ci95": [
+       0.4097,
+       0.875
+      ],
+      "n_neg": 12,
+      "n_pos": 12,
+      "p_exact_one_sided": 0.10946
+     }
+    },
+    "stage1": {
+     "combined": {
+      "auc": 0.7738,
+      "ci95": [
+       0.5238,
+       0.9643
+      ],
+      "n_neg": 7,
+      "n_pos": 12,
+      "p_exact_one_sided": 0.025879
+     },
+     "ecfp4": {
+      "auc": 0.9286,
+      "ci95": [
+       0.7738,
+       1.0
+      ],
+      "n_neg": 7,
+      "n_pos": 12,
+      "p_exact_one_sided": 0.000595
+     },
+     "vina_raw": {
+      "auc": 0.5476,
+      "ci95": [
+       0.25,
+       0.8333
+      ],
+      "n_neg": 7,
+      "n_pos": 12,
+      "p_exact_one_sided": 0.38662
+     }
+    }
+   },
+   "verdict": "CLOSE_STAGE1_ONLY"
+  }
+ },
+ "mash": {
+  "baselines": {
+   "ecfp4_all24": {
+    "auc": 0.6142857142857143,
+    "ci95": [
+     0.3642857142857143,
+     0.8571428571428571
+    ],
+    "n": 24
+   },
+   "l1000_13": {
+    "auc": 0.8889,
+    "ci95": [
+     0.6667,
+     1.0
+    ],
+    "n": 13,
+    "n_neg": 9,
+    "n_pos": 4
+   },
+   "l1000_13_dd": {
+    "auc": 0.5833,
+    "ci95": [
+     0.2778,
+     0.8889
+    ],
+    "n": 13,
+    "n_neg": 9,
+    "n_pos": 4
+   }
+  },
+  "ccu": {
+   "aborted_attempt_1": 0.76,
+   "batches_planned": 7,
+   "batches_run": 2,
+   "completed_attempt_2": 0.67,
+   "gates_failed": [
+    "G1",
+    "G2",
+    "G5"
+   ],
+   "gates_not_evaluable": [
+    "G4",
+    "G6"
+   ],
+   "option_a_k384": 0.57,
+   "total": 2.0,
+   "watchdog_cap_ccu": 0.6,
+   "watchdog_reason": "spending reached 0.558 CCU (cap 0.60)",
+   "watchdog_spent_ccu": 0.558
+  },
+  "env_freeze_optionA": {
+   "carried_over": [
+    "python_version",
+    "hf_models"
+   ],
+   "gpu_name": "NVIDIA L4",
+   "pip_freeze_entries": 0,
+   "reconstruction_complete": false,
+   "reconstruction_missing": [
+    "pip_freeze"
+   ],
+   "vllm_engine_version": "0.35.0"
+  },
+  "gate_thresholds": {
+   "long_gene_bp": 200000,
+   "max_long_gene_frac_top50": 0.3,
+   "min_core_frac_top200": 0.15,
+   "min_core_frac_top50": 0.1
+  },
+  "panel": {
+   "ecm_panel_n": 43,
+   "ecm_panel_sha256": "4cfc8e92f7868f8214446c7261c7e42a32da5e74c9886515e08a169560963297",
+   "frozen_panel_sha256": "6f1737f8eeba2ecc6f1402c84880ca0503a3e4c12767797cddec09cbaa04b8c1",
+   "n": 24,
+   "n_neg": 14,
+   "n_pos": 10
+  },
+  "scrna": {
+   "auc_dd": {
+    "auc": 0.3429,
+    "ci95": [
+     0.1357,
+     0.5714
+    ],
+    "n": 24,
+    "n_pos": 10,
+    "n_ties_at_zero": 0,
+    "p_exact_perm": 0.9042
+   },
+   "auc_dd_l1000_subset": {
+    "auc": 0.2778,
+    "ci95": [
+     0.0556,
+     0.6111
+    ],
+    "n": 13,
+    "n_pos": 4,
+    "n_ties_at_zero": 0,
+    "p_exact_perm": 0.9007
+   },
+   "auc_ecm43": {
+    "auc": 0.4857,
+    "ci95": [
+     0.2429,
+     0.7216
+    ],
+    "n": 24,
+    "n_pos": 10,
+    "n_ties_at_zero": 0,
+    "p_exact_perm": 0.5571
+   },
+   "auc_ecm43_l1000_subset": {
+    "auc": 0.4444,
+    "ci95": [
+     0.1111,
+     0.8056
+    ],
+    "n": 13,
+    "n_pos": 4,
+    "n_ties_at_zero": 0,
+    "p_exact_perm": 0.6448
+   },
+   "auc_shuffled": {
+    "auc": 0.6036,
+    "ci95": [
+     0.35,
+     0.8571
+    ],
+    "n": 24,
+    "n_pos": 10,
+    "n_ties_at_zero": 2,
+    "p_exact_perm": 0.2057
+   },
+   "cohort": "GSE136103",
+   "gate": {
+    "authorized": true,
+    "core_hits_top200": 12,
+    "core_hits_top50": 11,
+    "core_panel_n": 43,
+    "failures": [],
+    "long_gene_frac_top200": 0.02,
+    "long_gene_frac_top50": 0.04,
+    "modality": "scRNA-seq",
+    "state": "HSC_activated_scRNA",
+    "undeclared_modality_failures": []
+   },
+   "margin_vs_shuffled": -0.2607,
+   "max_tokens": 384,
+   "modality": "scRNA-seq",
+   "n_generations": 24,
+   "n_hit_token_cap": 24,
+   "n_with_down_arm": 24,
+   "ties_at_zero": 0,
+   "tokens": [
+    384,
+    384,
+    384,
+    384,
+    384,
+    384,
+    384,
+    384,
+    384,
+    384,
+    384,
+    384,
+    384,
+    384,
+    384,
+    384,
+    384,
+    384,
+    384,
+    384,
+    384,
+    384,
+    384,
+    384
+   ],
+   "tokens_median": 384.0
+  },
+  "snrna": {
+   "auc_dd_k2048": {
+    "auc": 0.5964,
+    "ci95": [
+     0.4286,
+     0.7679
+    ],
+    "n": 24
+   },
+   "auc_ecm43_k2048": {
+    "auc": 0.5,
+    "ci95": [
+     0.35,
+     0.65
+    ],
+    "n": 24
+   },
+   "cohort": "GSE212837",
+   "dd_scores_tied_at_zero": 18,
+   "ecm43_scores_tied_at_zero": 22,
+   "gate": {
+    "authorized": false,
+    "core_hits_top200": 4,
+    "core_hits_top50": 0,
+    "core_panel_n": 43,
+    "failures": [
+     "MODALITY_MISMATCH",
+     "NONCODING_IN_TOP50",
+     "LONG_NUCLEAR_INTRON_DOMINANCE",
+     "CORE_PANEL_TOP50_LOW",
+     "CORE_PANEL_TOP200_LOW",
+     "GENERIC_GATE_BLOCK"
+    ],
+    "long_gene_frac_top200": 0.735,
+    "long_gene_frac_top50": 0.82,
+    "modality": "snRNA-seq",
+    "state": "HSC_activated",
+    "undeclared_modality_failures": [
+     "MODALITY_UNKNOWN",
+     "NONCODING_IN_TOP50",
+     "LONG_NUCLEAR_INTRON_DOMINANCE",
+     "CORE_PANEL_TOP50_LOW",
+     "CORE_PANEL_TOP200_LOW"
+    ]
+   },
+   "max_tokens": 2048,
+   "modality": "snRNA-seq",
+   "n_generations": 24,
+   "n_hit_token_cap": 2,
+   "n_with_down_arm": 1,
+   "tokens": [
+    21,
+    163,
+    21,
+    21,
+    3,
+    23,
+    3,
+    2048,
+    2048,
+    21,
+    21,
+    123,
+    165,
+    21,
+    165,
+    371,
+    33,
+    3,
+    21,
+    57,
+    3,
+    3,
+    21,
+    21
+   ],
+   "tokens_max": 2048,
+   "tokens_median": 21.0,
+   "tokens_min": 3
+  },
+  "vllm_engine_version_snrna_log": "0.35.0"
+ },
+ "schema": "failure_modes_note_metrics_v1",
+ "sources_sha256": {
+  "diseases/fabry-gla/calibration_panel_frozen.json": "bcd5e793eb6903963284694b938c3917b5770339b9751f77cad7c9206d63dea7",
+  "diseases/fabry-gla/cpu_dock/opus_audit.json": "6853cadfd7a33d53b5bcdc9cc8de8af6c5f5310b438bd3c6f7aa527360ff1064",
+  "diseases/fabry-gla/cpu_dock/raw.json": "6fda3395766885eb70299f5e55311fbae7c530989acad90367866b5e0d5c10cb",
+  "diseases/fabry-gla/cpu_dock/results.json": "3b4aa7ce7940dcb3d9d9b7822bf996626dd84896abab2eb2eca764ac1ccf2eb2",
+  "diseases/fabry-gla/cpu_dock/spec_frozen.json": "76209016c0dabf46d9f807ce785c175541fd10e25ae0b3b91810d6642c4285c4",
+  "diseases/fabry-gla/cpu_dock/validity.json": "4ac07b0e6f45d52dff5f391350c9ecba59630813c9d003981c042fe66b1b3402",
+  "diseases/fabry-gla/gla_variant_catalog_frozen.json": "d0125487962076a2ffae0255c06819411a4667d5a5ae3a18085ba8de33cc3383",
+  "diseases/fabry-gla/s0_attempt2_raw.json": "1c9577010a2ae6b083c8b929938879eb985daac6ba2def9fa581c700bb892d17",
+  "diseases/fabry-gla/s0_results.json": "fa86092f5ce73b35d05239c8a08da3587f8136d69c66b2107ecb5893f7afa579",
+  "diseases/fabry-gla/s0_variant_predictions_frozen.json": "a5d7ac78af026c0878e3b190a6b1c45f9a63eaa7a7c313d09e7b7c49a348c0c8",
+  "diseases/fabry-gla/s0_variant_predictions_v2_goldilocks.json": "4fd653c2c88328dcb0cb5100a95a64004ec056ae7075a1f8e2011eefe60d1a7c",
+  "diseases/fabry-gla/s1_attempt2_vm.log": "0227809e873ee7a514643535edb9d37ae5e43b1c9c907ddb2e2394deac67a286",
+  "diseases/fabry-gla/s1_results.json": "68f7694ad4d36c864f1aea9118acacd06bdfac20979cb04b331603aaf337ad39",
+  "diseases/fabry-gla/s1_scoring_spec_frozen.json": "31509dcb2d3e47c8e562a7b39c7a2d94e21270f7a62b46f5c56fbba456bec970",
+  "diseases/fabry-gla/state.json": "e5cf090780fa93d0bc5ad36ad6c3b626775ff0e698cc06b5b581dc9e9bc917c5",
+  "diseases/mash-fibrosis/calibration_panel_frozen.json": "61ac0aaec35c8352768c9963391954117920e4b3805a8a227511b29f883f7e37",
+  "diseases/mash-fibrosis/cell_sentences_4lineages_clean.json": "760632e1f4bc1b1f8814695b8f03f7ea60fd3dca58b76d563e19e6639007d25f",
+  "diseases/mash-fibrosis/cell_sentences_scrna_optionA.json": "e905b45e6504cc111587f0807043534b25aff295cc13514b1be671fb337b5524",
+  "diseases/mash-fibrosis/checkpoint02_calibration_raw.json": "560e1a9029da93c9d03b7fb97fd762e240b2dfe532455fb89bc59c7be37017c5",
+  "diseases/mash-fibrosis/checkpoint02_calibration_report.json": "8e0dd180eca2b011cbf0f6f568324ea941a5eb35545315e5e6bda49792f3f1a3",
+  "diseases/mash-fibrosis/checkpoint02_calibration_vm.log": "7f72bd15bccc42eebb6419cca766d21111ebff6fe481158584d4d81535eb43ac",
+  "diseases/mash-fibrosis/checkpoint02b_scrna_optionA_report.json": "c323c2a97da2bcaee61f87729f01049b9d4ec11417a9fc003263ab19ea599b75",
+  "diseases/mash-fibrosis/core_liver_ecm_panel.json": "1c76a7b9753a3e835607a85b14c95e471f4a7a0ae891b280053bec3e274bb955",
+  "diseases/mash-fibrosis/env_freeze_optionA.json": "44fc3931c8f397481d962f2a82b0fe686231bbb3c737d33ae1bd808416017536",
+  "diseases/mash-fibrosis/l1000_baseline_subset.json": "4572973a6663fa5f8b2e632d4172ee616fc1808ce028461173bb8b4deb71df4c",
+  "diseases/mash-fibrosis/state.json": "253442c2788da43890ac7cb1713fed3487ab30027be85a9db5294fcb82625d63"
+ },
+ "versions": {
+  "boltz": "2.2.1",
+  "rdkit": "2026.09.3",
+  "thermompnn_commit": "370f76ec62bd",
+  "vina": "1.2.7",
+  "vllm": "0.35.0",
+  "vllm_snrna_log": "0.35.0"
+ }
+}

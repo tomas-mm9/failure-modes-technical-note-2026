@@ -1,0 +1,25 @@
+id,public_name,pubchem_cid,label,stratum,n_tokens_snrna,dd_snrna,ecm43_snrna,n_tokens_scrna,dd_scrna,ecm43_scrna,l1000_position,l1000_dd,l1000_ecm43
+MASH-T1-01,resmetirom,15981237,1,tier1_clinical_positive,21,-0.0,-0.0,384,-0.2792,-0.4442,,,
+MASH-T1-02,pioglitazone,4829,1,tier1_clinical_positive,163,-0.0,-0.0,384,0.0072,0.5573,10,-0.0472,0.2251
+MASH-T1-03,lanifibranor,68677842,1,tier1_clinical_positive,21,0.45,-0.0,384,0.2184,0.8854,,,
+MASH-T1-04,obeticholic acid,447715,1,tier1_clinical_positive,21,-0.0,-0.0,384,0.0335,0.4708,,,
+MASH-T2-01,denifanstat,66548316,1,tier2_human_mash_hsc_pcls,3,-0.0,-0.0,384,-0.463,-0.6927,,,
+MASH-T2-02,aramchol,18738120,1,tier2_human_mash_hsc_pcls,23,-0.0,-0.0,384,-0.4702,-0.6436,,,
+MASH-T2-03,alpha-tocopherol,14985,1,tier2_human_mash_hsc_pcls,3,-0.0,-0.0,384,-0.0036,0.5833,,,
+MASH-T2-04,pentoxifylline,4740,1,tier2_human_mash_hsc_pcls,2048,0.4653,-0.418,384,-0.173,-0.7252,9,-0.058,0.1424
+MASH-T2-05,pirfenidone,40632,1,tier2_human_mash_hsc_pcls,2048,0.0244,0.1904,384,-0.4568,-0.5052,11,-0.0497,0.1539
+MASH-T2-06,nintedanib,135423438,1,tier2_human_mash_hsc_pcls,21,-0.0,-0.0,384,-0.2395,-0.3719,7,-0.2436,0.2268
+MASH-NEG-01,selonsertib,71245288,0,mash_clinical_failure_ph3,21,-0.0,-0.0,384,-0.4406,-0.6562,,,
+MASH-NEG-02,emricasan,12000240,0,mash_clinical_failure_ph2b,123,-0.2623,-0.0,384,0.0677,0.6573,,,
+MASH-NEG-03,elafibranor,9864881,0,mash_clinical_failure_ph3,165,-0.0,-0.0,384,-0.4522,-0.5469,,,
+MASH-NEG-04,cenicriviroc,11285792,0,mash_clinical_failure_ph3,21,-0.0,-0.0,384,0.002,0.5655,,,
+MASH-NEU-01,cetirizine,2678,0,neutral_unrelated_control,165,-0.0,-0.0,384,0.0859,0.9896,0,-0.5276,-0.1636
+MASH-NEU-02,fexofenadine,3348,0,neutral_unrelated_control,371,0.4622,-0.0,384,0.3276,-0.9375,2,-0.2236,0.1227
+MASH-NEU-03,sumatriptan,5358,0,neutral_unrelated_control,33,-0.0,-0.0,384,-0.4392,-0.6406,12,-0.4709,-0.4679
+MASH-NEU-04,gabapentin,3446,0,neutral_unrelated_control,3,-0.0,-0.0,384,-0.456,-0.599,4,0.0313,-0.0639
+MASH-NEU-05,levetiracetam,5284583,0,neutral_unrelated_control,21,-0.0,-0.0,384,0.0349,0.6094,5,-0.3126,-0.0368
+MASH-NEU-06,tamsulosin,129211,0,neutral_unrelated_control,57,0.4643,-0.0,384,0.0771,0.4531,,,
+MASH-NEU-07,ondansetron,4595,0,neutral_unrelated_control,3,-0.0,-0.0,384,0.0554,-0.2708,8,-0.0646,-0.0702
+MASH-NEU-08,famotidine,5702160,0,neutral_unrelated_control,3,-0.0,-0.0,384,-0.1218,0.381,1,-0.2365,0.0536
+MASH-NEU-09,finasteride,57363,0,neutral_unrelated_control,21,-0.0,-0.0,384,0.0486,-0.2934,3,0.055,-0.1046
+MASH-NEU-10,memantine,4054,0,neutral_unrelated_control,21,-0.0,-0.0,384,-0.4327,-0.7008,6,0.4922,0.4028

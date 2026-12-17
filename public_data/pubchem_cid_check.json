@@ -1,0 +1,298 @@
+{
+ "schema": "failure_modes_pubchem_cid_check_v1",
+ "checked": "2026-12-16",
+ "method": "Each CID was requested from PubChem PUG REST on its own and its InChIKey compared, block by block, with the key of the frozen panel entry. The keys are not reproduced here.",
+ "n": 48,
+ "n_connectivity_layer_match": 48,
+ "n_stereo_layer_match": 38,
+ "items": [
+  {
+   "id": "MASH-T1-01",
+   "pubchem_cid": 15981237,
+   "connectivity_layer_match": true,
+   "stereo_layer_match": true
+  },
+  {
+   "id": "MASH-T1-02",
+   "pubchem_cid": 4829,
+   "connectivity_layer_match": true,
+   "stereo_layer_match": true
+  },
+  {
+   "id": "MASH-T1-03",
+   "pubchem_cid": 68677842,
+   "connectivity_layer_match": true,
+   "stereo_layer_match": true
+  },
+  {
+   "id": "MASH-T1-04",
+   "pubchem_cid": 447715,
+   "connectivity_layer_match": true,
+   "stereo_layer_match": false
+  },
+  {
+   "id": "MASH-T2-01",
+   "pubchem_cid": 66548316,
+   "connectivity_layer_match": true,
+   "stereo_layer_match": true
+  },
+  {
+   "id": "MASH-T2-02",
+   "pubchem_cid": 18738120,
+   "connectivity_layer_match": true,
+   "stereo_layer_match": false
+  },
+  {
+   "id": "MASH-T2-03",
+   "pubchem_cid": 14985,
+   "connectivity_layer_match": true,
+   "stereo_layer_match": false
+  },
+  {
+   "id": "MASH-T2-04",
+   "pubchem_cid": 4740,
+   "connectivity_layer_match": true,
+   "stereo_layer_match": true
+  },
+  {
+   "id": "MASH-T2-05",
+   "pubchem_cid": 40632,
+   "connectivity_layer_match": true,
+   "stereo_layer_match": true
+  },
+  {
+   "id": "MASH-T2-06",
+   "pubchem_cid": 135423438,
+   "connectivity_layer_match": true,
+   "stereo_layer_match": true
+  },
+  {
+   "id": "MASH-NEG-01",
+   "pubchem_cid": 71245288,
+   "connectivity_layer_match": true,
+   "stereo_layer_match": true
+  },
+  {
+   "id": "MASH-NEG-02",
+   "pubchem_cid": 12000240,
+   "connectivity_layer_match": true,
+   "stereo_layer_match": false
+  },
+  {
+   "id": "MASH-NEG-03",
+   "pubchem_cid": 9864881,
+   "connectivity_layer_match": true,
+   "stereo_layer_match": false
+  },
+  {
+   "id": "MASH-NEG-04",
+   "pubchem_cid": 11285792,
+   "connectivity_layer_match": true,
+   "stereo_layer_match": false
+  },
+  {
+   "id": "MASH-NEU-01",
+   "pubchem_cid": 2678,
+   "connectivity_layer_match": true,
+   "stereo_layer_match": true
+  },
+  {
+   "id": "MASH-NEU-02",
+   "pubchem_cid": 3348,
+   "connectivity_layer_match": true,
+   "stereo_layer_match": true
+  },
+  {
+   "id": "MASH-NEU-03",
+   "pubchem_cid": 5358,
+   "connectivity_layer_match": true,
+   "stereo_layer_match": true
+  },
+  {
+   "id": "MASH-NEU-04",
+   "pubchem_cid": 3446,
+   "connectivity_layer_match": true,
+   "stereo_layer_match": true
+  },
+  {
+   "id": "MASH-NEU-05",
+   "pubchem_cid": 5284583,
+   "connectivity_layer_match": true,
+   "stereo_layer_match": false
+  },
+  {
+   "id": "MASH-NEU-06",
+   "pubchem_cid": 129211,
+   "connectivity_layer_match": true,
+   "stereo_layer_match": false
+  },
+  {
+   "id": "MASH-NEU-07",
+   "pubchem_cid": 4595,
+   "connectivity_layer_match": true,
+   "stereo_layer_match": true
+  },
+  {
+   "id": "MASH-NEU-08",
+   "pubchem_cid": 5702160,
+   "connectivity_layer_match": true,
+   "stereo_layer_match": true
+  },
+  {
+   "id": "MASH-NEU-09",
+   "pubchem_cid": 57363,
+   "connectivity_layer_match": true,
+   "stereo_layer_match": false
+  },
+  {
+   "id": "MASH-NEU-10",
+   "pubchem_cid": 4054,
+   "connectivity_layer_match": true,
+   "stereo_layer_match": true
+  },
+  {
+   "id": "FAB-POS-01",
+   "pubchem_cid": 176077,
+   "connectivity_layer_match": true,
+   "stereo_layer_match": true
+  },
+  {
+   "id": "FAB-POS-02",
+   "pubchem_cid": 10261406,
+   "connectivity_layer_match": true,
+   "stereo_layer_match": true
+  },
+  {
+   "id": "FAB-POS-03",
+   "pubchem_cid": 12103488,
+   "connectivity_layer_match": true,
+   "stereo_layer_match": true
+  },
+  {
+   "id": "FAB-POS-04",
+   "pubchem_cid": 77014331,
+   "connectivity_layer_match": true,
+   "stereo_layer_match": true
+  },
+  {
+   "id": "FAB-POS-05",
+   "pubchem_cid": 137646452,
+   "connectivity_layer_match": true,
+   "stereo_layer_match": true
+  },
+  {
+   "id": "FAB-POS-06",
+   "pubchem_cid": 77014330,
+   "connectivity_layer_match": true,
+   "stereo_layer_match": true
+  },
+  {
+   "id": "FAB-POS-07",
+   "pubchem_cid": 145956209,
+   "connectivity_layer_match": true,
+   "stereo_layer_match": true
+  },
+  {
+   "id": "FAB-POS-08",
+   "pubchem_cid": 145956399,
+   "connectivity_layer_match": true,
+   "stereo_layer_match": true
+  },
+  {
+   "id": "FAB-POS-09",
+   "pubchem_cid": 145972204,
+   "connectivity_layer_match": true,
+   "stereo_layer_match": true
+  },
+  {
+   "id": "FAB-POS-10",
+   "pubchem_cid": 9882222,
+   "connectivity_layer_match": true,
+   "stereo_layer_match": true
+  },
+  {
+   "id": "FAB-POS-11",
+   "pubchem_cid": 12103482,
+   "connectivity_layer_match": true,
+   "stereo_layer_match": true
+  },
+  {
+   "id": "FAB-POS-12",
+   "pubchem_cid": 46906930,
+   "connectivity_layer_match": true,
+   "stereo_layer_match": true
+  },
+  {
+   "id": "FAB-NEG-01",
+   "pubchem_cid": 2132,
+   "connectivity_layer_match": true,
+   "stereo_layer_match": false
+  },
+  {
+   "id": "FAB-NEG-02",
+   "pubchem_cid": 11001318,
+   "connectivity_layer_match": true,
+   "stereo_layer_match": true
+  },
+  {
+   "id": "FAB-NEG-03",
+   "pubchem_cid": 16678941,
+   "connectivity_layer_match": true,
+   "stereo_layer_match": true
+  },
+  {
+   "id": "FAB-NEG-04",
+   "pubchem_cid": 46199646,
+   "connectivity_layer_match": true,
+   "stereo_layer_match": true
+  },
+  {
+   "id": "FAB-NEG-05",
+   "pubchem_cid": 51634,
+   "connectivity_layer_match": true,
+   "stereo_layer_match": true
+  },
+  {
+   "id": "FAB-NEG-06",
+   "pubchem_cid": 441314,
+   "connectivity_layer_match": true,
+   "stereo_layer_match": true
+  },
+  {
+   "id": "FAB-NEG-07",
+   "pubchem_cid": 444020,
+   "connectivity_layer_match": true,
+   "stereo_layer_match": true
+  },
+  {
+   "id": "FAB-NEG-08",
+   "pubchem_cid": 29435,
+   "connectivity_layer_match": true,
+   "stereo_layer_match": true
+  },
+  {
+   "id": "FAB-NEG-09",
+   "pubchem_cid": 10240946,
+   "connectivity_layer_match": true,
+   "stereo_layer_match": true
+  },
+  {
+   "id": "FAB-NEG-10",
+   "pubchem_cid": 154234,
+   "connectivity_layer_match": true,
+   "stereo_layer_match": true
+  },
+  {
+   "id": "FAB-NEG-11",
+   "pubchem_cid": 34359,
+   "connectivity_layer_match": true,
+   "stereo_layer_match": true
+  },
+  {
+   "id": "FAB-NEG-12",
+   "pubchem_cid": 130956,
+   "connectivity_layer_match": true,
+   "stereo_layer_match": true
+  }
+ ]
+}

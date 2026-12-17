@@ -1,0 +1,25 @@
+id,public_name,pubchem_cid,vina_position,label,stratum,boltz_iptm,boltz_combined,ecfp4_loo,vina_combined,vina_energy,pose_stereocentres_checked,pose_stereocentres_inverted,pose_vetoed
+FAB-NEG-02,tafamidis,11001318,13,0,negative_other_target_chaperone,0.7907362580299377,0.192708333,-0.0966810966810967,0.666666667,6.489,0,0,False
+FAB-POS-02,"2,5-dideoxy-2,5-imino-D-altritol (DIA)",10261406,1,1,positive_published_binder,0.9600455164909363,0.619791667,0.25858123569794045,0.666666667,6.009,4,3,True
+FAB-NEG-01,ambroxol,2132,12,0,negative_other_target_chaperone,0.9344633221626282,0.203125,0.05410447761194029,0.375,5.867,2,0,False
+FAB-POS-04,DGJ N-(4-methylthiophenyl)thiourea (DGJ-ArT),77014331,3,1,positive_published_binder,0.9509808421134949,0.713541667,0.39648117839607205,0.916666667,6.168,4,0,False
+FAB-POS-12,C-alkyl DGJ analogue (Adenophora iminosugar series),46906930,11,1,positive_published_binder,0.951616108417511,0.609375,0.2129629629629629,0.229166667,5.158,5,0,False
+FAB-NEG-12,minodronic acid,130956,23,0,negative_property_matched_approved_drug,0.9424077272415161,0.338541667,-0.03837099811676083,0.145833333,5.026,0,0,False
+FAB-NEG-08,"duvoglustat (1-deoxynojirimycin, DNJ)",29435,19,0,negative_hard_polar_analogue,0.97833651304245,0.666666667,0.5714285714285714,0.479166667,5.284,4,1,True
+FAB-NEG-10,peramivir,154234,21,0,negative_property_matched_approved_drug,0.9314000606536865,0.234375,-0.016362786348761094,0.145833333,5.112,5,2,True
+FAB-POS-05,pyrrolidine iminosugar 5-cyclohexylpentanamide,137646452,4,1,positive_published_binder,0.9469949007034302,0.526041667,0.275293095961789,0.729166667,6.782,4,0,False
+FAB-NEG-09,4-epi-isofagomine,10240946,20,0,negative_hard_polar_analogue,0.9758081436157227,0.619791667,0.015873015873015872,0.5625,5.227,3,0,False
+FAB-POS-08,aminomethyl-DGJ 3-bromocinnamamide,145956399,7,1,positive_published_binder,0.9555495381355286,0.598958333,0.29165120593692023,0.854166667,6.11,4,1,True
+FAB-NEG-11,carbidopa,34359,22,0,negative_property_matched_approved_drug,0.899526059627533,0.265625,-0.03037752414398595,0.375,5.665,1,1,True
+FAB-POS-11,ADMDP stereoisomer,12103482,10,1,positive_published_binder,0.9693480730056763,0.682291667,0.6071428571428572,0.395833333,4.657,4,2,True
+FAB-POS-10,"1,4-dideoxy-1,4-imino-pentitol",9882222,9,1,positive_published_binder,0.9708910584449768,0.505208333,0.0,0.520833333,5.647,3,0,False
+FAB-POS-01,"migalastat (1-deoxygalactonojirimycin, DGJ; Galafold)",176077,0,1,positive_reference_chaperone,0.9779098033905029,0.651041667,-0.1428571428571429,0.520833333,5.216,4,0,False
+FAB-POS-09,aminomethyl-DGJ 3-cyclopentylpropanamide,145972204,8,1,positive_published_binder,0.9488677978515625,0.713541667,0.1306122448979592,0.770833333,6.044,4,1,True
+FAB-POS-06,DGJ-ArT N-(4-methoxyphenyl)thiourea,77014330,5,1,positive_published_binder,0.938574492931366,0.588541667,0.39007092198581567,0.666666667,6.414,4,0,False
+FAB-NEG-07,voglibose,444020,18,0,negative_hard_polar_analogue,0.9642394781112671,0.765625,0.004065040650406526,0.5625,5.177,5,1,True
+FAB-NEG-04,tezacaftor,46199646,15,0,negative_other_target_chaperone,0.7514982223510742,0.359375,-0.2590430402930403,0.5,5.916,1,0,False
+FAB-NEG-05,miglustat (N-butyl-deoxynojirimycin),51634,16,0,negative_hard_polar_analogue,0.9725337624549866,0.682291667,-0.3440860215053763,0.041666667,3.913,4,1,True
+FAB-NEG-06,miglitol,441314,17,0,negative_hard_polar_analogue,0.9678208231925964,0.598958333,-0.3440860215053763,0.708333333,5.727,4,1,True
+FAB-POS-07,aminomethyl-DGJ 4-CF3-cinnamamide,145956209,6,1,positive_published_binder,0.9508908987045288,0.5,0.28484848484848485,0.4375,6.121,4,1,True
+FAB-NEG-03,lumacaftor,16678941,14,0,negative_other_target_chaperone,0.8230907917022705,0.369791667,-0.2540611562350693,0.666666667,8.437,0,0,False
+FAB-POS-03,ADMDP stereoisomer (aminomethyl-dihydroxy-hydroxymethylpyrrolidine),12103488,2,1,positive_published_binder,0.963891327381134,0.494791667,0.6071428571428572,0.5625,5.87,4,0,False
