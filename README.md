@@ -2,7 +2,7 @@
 
 Technical note (preprint, not peer reviewed) and the material needed to check it.
 Author: Tomás Mallaina Montalbán, Independent Researcher. ORCID 0009-0000-6823-4741.
-Zenodo DOI: `10.5281/zenodo.25310644`; repository: https://github.com/tomas-mm9/failure-modes-technical-note-2026.
+Zenodo: concept DOI `10.5281/zenodo.25310643` (always the latest version); this version, v2.0: `10.5281/zenodo.25462409`; previous version, v1: `10.5281/zenodo.25310644`; repository: https://github.com/tomas-mm9/failure-modes-technical-note-2026.
 Licence: Apache-2.0 for the code, data tables and figures of this repository; the note itself is CC BY 4.0 on Zenodo.
 
 ## Contents
@@ -57,6 +57,10 @@ recorded in the frozen panel: 48 of 48 agree in the 14-character connectivity bl
 stereochemical layer, because the record PubChem holds for a CID may carry a different stereochemical layer from the panel entry. The other 10 differ in the stereochemical layer only (`public_data/pubchem_cid_check.json`
 lists them). Use a CID to find the compound, not to recover its stereochemistry: the exact structure of every control is fixed by the
 SHA-256 digest of its frozen panel (full digests in `public_data/note_metrics.json`).
+
+## Changes since v1
+
+Version 2.0 (Zenodo `10.5281/zenodo.25462409`, tag `v2.0`) regenerates Figure 3a so that the lower bound of the 95% CI of the full-panel ECFP4 ROC AUC agrees with Table 2 and the text (0.680 instead of 0.674 in v1). No change to the text or to any other result: `public_data/note_metrics.json` carries the corrected interval and a `v2_amendments` record, `reproduce/` still agrees on all 23 rows, the gates are unchanged, and the DOI printed on the cover and in the availability statement is the one of this version. The `.gitignore` is now a generic Python and LaTeX one. Version 1 (`10.5281/zenodo.25310644`) stays available on Zenodo and at commit `899c3c8` of this repository.
 
 ## Known limits
 

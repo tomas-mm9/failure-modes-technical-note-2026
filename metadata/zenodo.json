@@ -33,5 +33,8 @@
    "identifier": "10.5281/zenodo.24980794",
    "scheme": "doi"
   }
- ]
+ ],
+ "version": "2.0",
+ "publication_date": "2026-12-22",
+ "notes": "Version 2.0 regenerates Figure 3a so that the lower bound of the 95% CI of the full-panel ECFP4 ROC AUC agrees with Table 2 and the text (0.680 instead of 0.674 in v1). No change to the text or to any other result."
 }

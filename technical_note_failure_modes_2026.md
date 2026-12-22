@@ -3,7 +3,7 @@
 Tomás Mallaina Montalbán, Independent Researcher  
 tomas.mallamont@gmail.com · ORCID: 0009-0000-6823-4741  
 GitHub: https://github.com/tomas-mm9/failure-modes-technical-note-2026  
-Zenodo DOI (reserved): 10.5281/zenodo.25310644
+Zenodo DOI (reserved): 10.5281/zenodo.25462409
 
 *PREPRINT · Not peer reviewed*
 
@@ -98,7 +98,7 @@ The ThermoMPNN window hypothesis was formulated after its read-out, and the Vina
 
 ## Availability and disclosure
 
-Code, frozen result files (public names and PubChem CIDs of the control compounds, panel identifiers and scores, no structures), the GRCh38 gene-span table, figure scripts and checksums are at https://github.com/tomas-mm9/failure-modes-technical-note-2026 under Apache-2.0; this note is archived on Zenodo under CC BY 4.0 with DOI 10.5281/zenodo.25310644; the two gates are standalone modules. No GPU time was used for this note. Language models (Claude, Anthropic) assisted with code and drafting; every number in the text, tables and figures is generated from the frozen result files by the released scripts.
+Code, frozen result files (public names and PubChem CIDs of the control compounds, panel identifiers and scores, no structures), the GRCh38 gene-span table, figure scripts and checksums are at https://github.com/tomas-mm9/failure-modes-technical-note-2026 under Apache-2.0; this note is archived on Zenodo under CC BY 4.0 with DOI 10.5281/zenodo.25462409; the two gates are standalone modules. No GPU time was used for this note. Language models (Claude, Anthropic) assisted with code and drafting; every number in the text, tables and figures is generated from the frozen result files by the released scripts.
 
 Competing interests: The author declares no competing interests.
 

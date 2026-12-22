@@ -620,7 +620,7 @@
      "ecfp4": {
       "auc": 0.8611,
       "ci95": [
-       0.6736,
+       0.6804,
        1.0
       ],
       "n_neg": 12,
@@ -967,6 +967,21 @@
   "diseases/mash-fibrosis/l1000_baseline_subset.json": "4572973a6663fa5f8b2e632d4172ee616fc1808ce028461173bb8b4deb71df4c",
   "diseases/mash-fibrosis/state.json": "253442c2788da43890ac7cb1713fed3487ab30027be85a9db5294fcb82625d63"
  },
+ "v2_amendments": [
+  {
+   "from": [
+    0.6736,
+    1.0
+   ],
+   "id": "D-02",
+   "path": "fabry.vina.roc.full.ecfp4.ci95",
+   "reason": "same scores, same seed and same function; only the item order differs between the Boltz and the Vina script. The S1 value is the one printed by the text, Table 2 and Figure 2b.",
+   "to": [
+    0.6804,
+    1.0
+   ]
+  }
+ ],
  "versions": {
   "boltz": "2.2.1",
   "rdkit": "2026.09.3",

@@ -1,42 +1,23 @@
-# --- Python
+# Python
 __pycache__/
-*.py[cod]
-*.egg-info/
-.eggs/
-build/
-dist/
+*.pyc
 .venv/
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
-.ipynb_checkpoints/
 
-# --- Secrets & credentials (never commit)
+# Local environment files
 .env
 .env.*
 !.env.example
-*.pem
-*.key
-*.p12
-.netrc
-.pypirc
-credentials*.json
 
-# --- Layer-2 confidential material (Blind Vault; host-local only)
-ip_vault_*/
-background_ip_*
-*.ots
-*.ots.bak
-*confidential*
-secret_map*
-vault_entries*
-*.vault.json
-*.db
-*.sqlite*
+# Operating system
+.DS_Store
 
-# --- Bulky / ephemeral compute outputs
-*.h5ad
-*.ckpt
-*.safetensors
-checkpoints/
-wandb/
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
